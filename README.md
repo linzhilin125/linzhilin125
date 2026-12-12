@@ -1,4 +1,4 @@
-## LZL 🛌
+## 🛌
 
 - <a href="https://github.com/liyupi/free-programming-resources" target="_blank">求星星 ✨</a>
 
